@@ -1,5 +1,5 @@
 /*
- * Problem 2.3.1 Sell My Pet Food
+ * Problem 2.3.1 Sell My Dog Food
  * 
  * V1.0
  * 6/1/2019
@@ -146,4 +146,5 @@ public class DataCollector
     for (String word : this.targetWords)
       System.out.println(word);
   }
+
 }
